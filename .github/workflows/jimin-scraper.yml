@@ -1,0 +1,67 @@
+name: Jimin Chart Scraper
+
+on:
+  repository_dispatch:
+    types: [run-scraper]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout this repo (public data)
+        uses: actions/checkout@v4
+
+      - name: Checkout private code repo
+        uses: actions/checkout@v4
+        with:
+          repository: tempforjmf-creator/itunes-single
+          token: ${{ secrets.PRIVATE_REPO_PAT }}
+          path: scraper-code
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: scraper-code/package-lock.json
+
+      - name: Install dependencies
+        working-directory: scraper-code
+        run: npm install
+
+      - name: Run Jimin scraper
+        working-directory: scraper-code
+        env:
+          HISTORY_PATH: ${{ github.workspace }}/data/history.json
+          OUTPUT_PATH: ${{ github.workspace }}/data/latest.json
+        run: |
+          mkdir -p "${{ github.workspace }}/data"
+          node jimin-scraper.js
+
+      - name: Upload current run as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jimin-rankings-${{ github.run_id }}
+          path: data/latest.json
+          retention-days: 30
+          if-no-files-found: warn
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          for f in data/history.json data/latest.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            else
+              echo "$f tidak ada, dilewati"
+            fi
+          done
+
+          git diff --staged --quiet || git commit -m "chore: update Jimin chart data [skip ci]"
+          git push
