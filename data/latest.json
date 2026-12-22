@@ -1,110 +1,64 @@
 {
-  "generatedAt": "2026-12-02T22:43:21.475Z",
+  "generatedAt": "2026-12-22T13:51:23.098Z",
   "regionsFetched": 119,
-  "regionsSucceeded": 119,
-  "regionsFailed": 0,
-  "jiminEntriesFound": 22,
-  "totalNumberOneRegionsCurrent": 0,
+  "regionsSucceeded": 61,
+  "regionsFailed": 58,
+  "jiminEntriesFound": 8,
+  "totalNumberOneRegionsCurrent": 2,
   "newSongsDetected": [],
-  "newNumberOnes": [],
-  "reEntries": [],
+  "newNumberOnes": [
+    {
+      "title": "Christmas Love",
+      "region": "Niger"
+    }
+  ],
+  "reEntries": [
+    {
+      "title": "Closer Than This",
+      "region": "Argentina",
+      "timesAtNumberOne": 2
+    }
+  ],
   "stillNumberOne": [],
   "currentChart": [
     {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Guinea-Bissau",
-      "rank": 12,
-      "previousRank": 12,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 2,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Guinea-Bissau",
-      "rank": 13,
-      "previousRank": 13,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 2,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
-      "region": "Guinea-Bissau",
-      "rank": 15,
-      "previousRank": 15,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 2,
+      "region": "Argentina",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "RE",
+      "rankDelta": null,
+      "sales": 9,
       "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 2,
+      "stale": false
     },
     {
-      "title": "Angel Pt. 2 (feat. JVKE, Charlie Puth & Muni Long)",
-      "artist": "Jimin & Fast & Furious: The Fast Saga",
-      "region": "Guinea-Bissau",
-      "rank": 17,
-      "previousRank": 17,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Niger",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "sales": 9,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Namibia",
+      "rank": 4,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "sales": 4,
       "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "Angel Pt. 1 (feat. Kodak Black, NLE Choppa, JVKE & Muni Long)",
-      "artist": "Jimin & Fast & Furious: The Fast Saga",
-      "region": "Guinea-Bissau",
-      "rank": 18,
-      "previousRank": 18,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Like Crazy",
-      "artist": "Jimin",
-      "region": "Guinea-Bissau",
-      "rank": 19,
-      "previousRank": 19,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Set Me Free, Pt. 2",
-      "artist": "Jimin",
-      "region": "Guinea-Bissau",
-      "rank": 20,
-      "previousRank": 20,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 20,
-      "previousRank": 23,
-      "rankChange": "+3",
-      "rankDelta": 3,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 0,
+      "stale": false
     },
     {
       "title": "Like Crazy",
@@ -116,67 +70,21 @@
       "rankDelta": 0,
       "sales": 1,
       "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 1,
+      "stale": false
     },
     {
-      "title": "Set Me Free, Pt. 2",
+      "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Cape Verde",
-      "rank": 36,
-      "previousRank": 36,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Like Crazy",
-      "artist": "Jimin",
-      "region": "Cape Verde",
-      "rank": 38,
-      "previousRank": 38,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Laos",
-      "rank": 46,
-      "previousRank": 46,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Like Crazy (English Version)",
-      "artist": "Jimin",
-      "region": "Cape Verde",
-      "rank": 47,
-      "previousRank": 47,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "region": "Malaysia",
+      "rank": 45,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
       "sales": 1,
       "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Micronesia",
-      "rank": 47,
-      "previousRank": 47,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 0,
+      "stale": false
     },
     {
       "title": "Smeraldo Garden Marching Band",
@@ -188,7 +96,8 @@
       "rankDelta": 0,
       "sales": 1,
       "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 1,
+      "stale": false
     },
     {
       "title": "Who",
@@ -200,43 +109,8 @@
       "rankDelta": 0,
       "sales": 1,
       "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Angel Pt. 1 (feat. Kodak Black, NLE Choppa, JVKE & Muni Long)",
-      "artist": "Jimin & Fast & Furious: The Fast Saga",
-      "region": "Micronesia",
-      "rank": 51,
-      "previousRank": 51,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Like Crazy (English Version)",
-      "artist": "Jimin",
-      "region": "Micronesia",
-      "rank": 52,
-      "previousRank": 52,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": false,
-      "numberOneCount": 0
-    },
-    {
-      "title": "Like Crazy",
-      "artist": "Jimin",
-      "region": "Micronesia",
-      "rank": 53,
-      "previousRank": 53,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 1,
+      "stale": false
     },
     {
       "title": "Closer Than This",
@@ -248,31 +122,8 @@
       "rankDelta": 0,
       "sales": 1,
       "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Set Me Free, Pt. 2",
-      "artist": "Jimin",
-      "region": "Micronesia",
-      "rank": 54,
-      "previousRank": 54,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 1,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Chile",
-      "rank": 84,
-      "previousRank": 91,
-      "rankChange": "+7",
-      "rankDelta": 7,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1
+      "numberOneCount": 1,
+      "stale": false
     }
   ],
   "lifetimeTotalsBySong": {
@@ -292,7 +143,7 @@
     "Who (Shibuyakei Remix)": 13,
     "Who (Instrumental)": 15,
     "Who (Funky Remix)": 17,
-    "Christmas Love": 21,
+    "Christmas Love": 22,
     "Who (Beautiful Mind Remix)": 25,
     "Like Crazy (Deep House Remix)": 33,
     "Like Crazy (UK Garage Remix)": 35,
@@ -307,7 +158,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1393,
+    "totalNumberOneEvents": 1395,
     "uniqueSongsWithNumberOne": 29
   }
 }
