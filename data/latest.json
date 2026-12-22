@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-22T17:03:42.320Z",
+  "generatedAt": "2026-12-22T18:03:46.170Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 25,
   "totalNumberOneRegionsCurrent": 3,
   "newSongsDetected": [],
-  "newNumberOnes": [
+  "newNumberOnes": [],
+  "reEntries": [],
+  "stillNumberOne": [
     {
       "title": "Christmas Love",
       "region": "Antigua & Barbuda"
-    }
-  ],
-  "reEntries": [],
-  "stillNumberOne": [
+    },
     {
       "title": "Closer Than This",
       "region": "Argentina"
@@ -29,9 +28,9 @@
       "artist": "Jimin",
       "region": "Antigua & Barbuda",
       "rank": 1,
-      "previousRank": null,
-      "rankChange": "NEW",
-      "rankDelta": null,
+      "previousRank": 1,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -133,9 +132,9 @@
       "artist": "Jimin",
       "region": "Malaysia",
       "rank": 15,
-      "previousRank": 56,
-      "rankChange": "+41",
-      "rankDelta": 41,
+      "previousRank": 15,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
