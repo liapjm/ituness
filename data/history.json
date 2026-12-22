@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-22T13:56:21.018Z",
+  "lastRunAt": "2026-12-22T14:09:45.098Z",
   "entries": {
     "set me free, pt. 2|hong kong": {
       "title": "Set Me Free, Pt. 2",
@@ -1304,14 +1304,15 @@
       "title": "Who",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
-      "lastRank": 13,
+      "lastRank": 17,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "who|kyrgyzstan": {
       "title": "Who",
@@ -2735,14 +2736,15 @@
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin Feat. Loco",
       "region": "Guinea-Bissau",
-      "lastRank": 12,
+      "lastRank": 16,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "smeraldo garden marching band|kyrgyzstan": {
       "title": "Smeraldo Garden Marching Band",
@@ -3826,7 +3828,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 1,
-      "lastSeenAt": "2026-12-22T13:56:21.018Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z"
     },
     "like crazy|uganda": {
       "title": "Like Crazy",
@@ -4169,14 +4171,15 @@
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
-      "lastRank": 19,
+      "lastRank": 23,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "like crazy|kyrgyzstan": {
       "title": "Like Crazy",
@@ -4820,13 +4823,15 @@
       "title": "With You",
       "artist": "Jimin",
       "region": "Sri Lanka",
-      "lastRank": null,
+      "lastRank": 28,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
-      "source": "backfill"
+      "source": "backfill",
+      "lastSales": 1,
+      "lastSeenAt": "2026-12-22T14:09:45.098Z"
     },
     "with you|romania": {
       "title": "With You",
@@ -5757,51 +5762,55 @@
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
-      "lastRank": 15,
+      "lastRank": 19,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-02T10:26:29.828Z",
       "lastNumberOneAt": "2026-09-02T10:26:29.828Z",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "angel pt. 2 (feat. jvke, charlie puth & muni long)|guinea-bissau": {
       "title": "Angel Pt. 2 (feat. JVKE, Charlie Puth & Muni Long)",
       "artist": "Jimin & Fast & Furious: The Fast Saga",
       "region": "Guinea-Bissau",
-      "lastRank": 17,
+      "lastRank": 21,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "angel pt. 1 (feat. kodak black, nle choppa, jvke & muni long)|guinea-bissau": {
       "title": "Angel Pt. 1 (feat. Kodak Black, NLE Choppa, JVKE & Muni Long)",
       "artist": "Jimin & Fast & Furious: The Fast Saga",
       "region": "Guinea-Bissau",
-      "lastRank": 18,
+      "lastRank": 22,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-04T00:00:00.000Z",
       "lastNumberOneAt": "2026-09-04T00:00:00.000Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "set me free, pt. 2|guinea-bissau": {
       "title": "Set Me Free, Pt. 2",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
-      "lastRank": 20,
+      "lastRank": 24,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-03T20:52:15.000Z",
       "lastNumberOneAt": "2026-09-03T20:52:15.000Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-02T22:43:21.475Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z",
+      "lastSales": 1
     },
     "like crazy (english version)|cape verde": {
       "title": "Like Crazy (English Version)",
@@ -6577,7 +6586,7 @@
       "lastNumberOneAt": "2026-12-22T13:51:23.098Z",
       "source": "backfill",
       "lastSales": 9,
-      "lastSeenAt": "2026-12-22T13:56:21.018Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z"
     },
     "closer than this|el salvador": {
       "title": "Closer Than This",
@@ -17034,7 +17043,7 @@
       "firstNumberOneAt": "2026-12-22T13:51:23.098Z",
       "lastNumberOneAt": "2026-12-22T13:51:23.098Z",
       "lastSales": 9,
-      "lastSeenAt": "2026-12-22T13:56:21.018Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z"
     },
     "christmas love|namibia": {
       "title": "Christmas Love",
@@ -17073,7 +17082,7 @@
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
       "lastSales": 0,
-      "lastSeenAt": "2026-12-22T13:56:21.018Z"
+      "lastSeenAt": "2026-12-22T14:09:45.098Z"
     }
   },
   "totals": {
