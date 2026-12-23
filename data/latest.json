@@ -1,37 +1,20 @@
 {
-  "generatedAt": "2026-12-23T08:03:34.284Z",
+  "generatedAt": "2026-12-23T09:03:39.713Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 26,
-  "totalNumberOneRegionsCurrent": 2,
+  "totalNumberOneRegionsCurrent": 1,
   "newSongsDetected": [],
   "newNumberOnes": [],
   "reEntries": [],
   "stillNumberOne": [
     {
       "title": "Christmas Love",
-      "region": "Malaysia"
-    },
-    {
-      "title": "Christmas Love",
       "region": "Niger"
     }
   ],
   "currentChart": [
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Malaysia",
-      "rank": 1,
-      "previousRank": 1,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
     {
       "title": "Christmas Love",
       "artist": "Jimin",
@@ -56,6 +39,19 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 2,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Malaysia",
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": "-1",
+      "rankDelta": -1,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -215,32 +211,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 38,
-      "previousRank": 38,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "With You",
-      "artist": "Jimin & HA SUNG WOON",
-      "region": "Sri Lanka",
-      "rank": 40,
-      "previousRank": 40,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin & Loco",
       "region": "Gambia",
@@ -254,6 +224,19 @@
       "stale": false
     },
     {
+      "title": "With You",
+      "artist": "Jimin & HA SUNG WOON",
+      "region": "Sri Lanka",
+      "rank": 42,
+      "previousRank": 40,
+      "rankChange": "-2",
+      "rankDelta": -2,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Who",
       "artist": "Jimin",
       "region": "Gambia",
@@ -261,6 +244,19 @@
       "previousRank": 43,
       "rankChange": "=",
       "rankDelta": 0,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Taiwan",
+      "rank": 44,
+      "previousRank": 38,
+      "rankChange": "-6",
+      "rankDelta": -6,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
