@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2026-12-23T20:03:44.467Z",
+  "generatedAt": "2026-12-23T21:03:40.733Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 31,
-  "totalNumberOneRegionsCurrent": 4,
+  "totalNumberOneRegionsCurrent": 5,
   "newSongsDetected": [],
-  "newNumberOnes": [],
+  "newNumberOnes": [
+    {
+      "title": "Christmas Love",
+      "region": "Vietnam"
+    }
+  ],
   "reEntries": [],
   "stillNumberOne": [
     {
@@ -80,6 +85,19 @@
       "stale": false
     },
     {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Vietnam",
+      "rank": 1,
+      "previousRank": 2,
+      "rankChange": "+1",
+      "rankDelta": 1,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Argentina",
@@ -90,19 +108,6 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 2,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Vietnam",
-      "rank": 2,
-      "previousRank": 2,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
       "stale": false
     },
     {
@@ -135,10 +140,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Jordan",
-      "rank": 9,
+      "rank": 10,
       "previousRank": 9,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
@@ -262,6 +267,19 @@
       "stale": false
     },
     {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 25,
+      "previousRank": 72,
+      "rankChange": "+47",
+      "rankDelta": 47,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Niger",
@@ -314,11 +332,11 @@
       "stale": false
     },
     {
-      "title": "With You",
-      "artist": "Jimin & HA SUNG WOON",
-      "region": "Sri Lanka",
-      "rank": 46,
-      "previousRank": 46,
+      "title": "Closer Than This",
+      "artist": "Jimin",
+      "region": "Micronesia",
+      "rank": 47,
+      "previousRank": 47,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -327,13 +345,13 @@
       "stale": false
     },
     {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Micronesia",
-      "rank": 47,
-      "previousRank": 47,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "title": "With You",
+      "artist": "Jimin & HA SUNG WOON",
+      "region": "Sri Lanka",
+      "rank": 50,
+      "previousRank": 46,
+      "rankChange": "-4",
+      "rankDelta": -4,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -366,19 +384,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 52,
-      "previousRank": 52,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin & Loco",
       "region": "Laos",
@@ -405,24 +410,24 @@
       "stale": false
     },
     {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Cape Verde",
-      "rank": 58,
-      "previousRank": 58,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Taiwan",
+      "rank": 55,
+      "previousRank": 52,
+      "rankChange": "-3",
+      "rankDelta": -3,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 72,
-      "previousRank": 72,
+      "title": "Smeraldo Garden Marching Band",
+      "artist": "Jimin & Loco",
+      "region": "Cape Verde",
+      "rank": 58,
+      "previousRank": 58,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -448,7 +453,7 @@
     "Who (Shibuyakei Remix)": 13,
     "Who (Instrumental)": 15,
     "Who (Funky Remix)": 17,
-    "Christmas Love": 27,
+    "Christmas Love": 28,
     "Who (Beautiful Mind Remix)": 25,
     "Like Crazy (Deep House Remix)": 33,
     "Like Crazy (UK Garage Remix)": 35,
@@ -463,7 +468,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1400,
+    "totalNumberOneEvents": 1401,
     "uniqueSongsWithNumberOne": 29
   }
 }
