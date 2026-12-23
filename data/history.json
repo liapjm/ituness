@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-23T14:03:41.490Z",
+  "lastRunAt": "2026-12-23T15:03:40.381Z",
   "entries": {
     "set me free, pt. 2|hong kong": {
       "title": "Set Me Free, Pt. 2",
@@ -341,14 +341,14 @@
       "title": "Who",
       "artist": "Jimin",
       "region": "Taiwan",
-      "lastRank": 77,
+      "lastRank": 90,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "who|vietnam": {
@@ -1291,7 +1291,7 @@
       "title": "Who",
       "artist": "Jimin",
       "region": "Gambia",
-      "lastRank": 43,
+      "lastRank": 44,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
@@ -1299,7 +1299,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "who|guinea-bissau": {
       "title": "Who",
@@ -1312,7 +1312,7 @@
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "who|kyrgyzstan": {
@@ -2699,7 +2699,7 @@
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin Feat. Loco",
       "region": "Cape Verde",
-      "lastRank": 57,
+      "lastRank": 58,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
@@ -2707,7 +2707,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "smeraldo garden marching band|fiji": {
       "title": "Smeraldo Garden Marching Band",
@@ -2725,7 +2725,7 @@
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin Feat. Loco",
       "region": "Gambia",
-      "lastRank": 42,
+      "lastRank": 43,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
@@ -2733,7 +2733,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "smeraldo garden marching band|guinea-bissau": {
       "title": "Smeraldo Garden Marching Band",
@@ -2746,7 +2746,7 @@
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "smeraldo garden marching band|kyrgyzstan": {
@@ -2772,7 +2772,7 @@
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "smeraldo garden marching band|micronesia": {
@@ -3223,13 +3223,15 @@
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Vietnam",
-      "lastRank": null,
+      "lastRank": 93,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
-      "source": "backfill"
+      "source": "backfill",
+      "lastSales": 0,
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "like crazy|south africa": {
       "title": "Like Crazy",
@@ -3831,7 +3833,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "like crazy|uganda": {
       "title": "Like Crazy",
@@ -4137,14 +4139,14 @@
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Cape Verde",
-      "lastRank": 14,
+      "lastRank": 15,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "like crazy|fiji": {
@@ -4182,7 +4184,7 @@
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "like crazy|kyrgyzstan": {
@@ -4220,7 +4222,7 @@
       "firstNumberOneAt": "2026-09-02T01:14:15.138Z",
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "like crazy|mongolia": {
@@ -4827,7 +4829,7 @@
       "title": "With You",
       "artist": "Jimin",
       "region": "Sri Lanka",
-      "lastRank": 42,
+      "lastRank": 43,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:14:15.138Z",
@@ -4835,7 +4837,7 @@
       "lastNumberOneAt": "2026-09-02T01:14:15.138Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "with you|romania": {
       "title": "With You",
@@ -5772,7 +5774,7 @@
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-02T10:26:29.828Z",
       "lastNumberOneAt": "2026-09-02T10:26:29.828Z",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "angel pt. 2 (feat. jvke, charlie puth & muni long)|guinea-bissau": {
@@ -5785,7 +5787,7 @@
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "angel pt. 1 (feat. kodak black, nle choppa, jvke & muni long)|guinea-bissau": {
@@ -5799,7 +5801,7 @@
       "firstNumberOneAt": "2026-09-04T00:00:00.000Z",
       "lastNumberOneAt": "2026-09-04T00:00:00.000Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "set me free, pt. 2|guinea-bissau": {
@@ -5820,13 +5822,13 @@
       "title": "Like Crazy (English Version)",
       "artist": "Jimin",
       "region": "Cape Verde",
-      "lastRank": 23,
+      "lastRank": 24,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "closer than this|micronesia": {
@@ -5839,7 +5841,7 @@
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-02T10:26:29.828Z",
       "lastNumberOneAt": "2026-09-02T10:26:29.828Z",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "angel pt. 1 (feat. kodak black, nle choppa, jvke & muni long)|micronesia": {
@@ -5853,7 +5855,7 @@
       "firstNumberOneAt": "2026-09-04T00:00:00.000Z",
       "lastNumberOneAt": "2026-09-04T00:00:00.000Z",
       "source": "backfill",
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "like crazy (english version)|micronesia": {
@@ -5866,21 +5868,21 @@
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z",
+      "lastSeenAt": "2026-12-23T15:03:40.381Z",
       "lastSales": 0
     },
     "closer than this|gambia": {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Gambia",
-      "lastRank": 45,
+      "lastRank": 46,
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "firstSeenAt": "2026-09-02T01:34:34.176Z",
       "firstNumberOneAt": "2026-09-02T10:26:29.828Z",
       "lastNumberOneAt": "2026-09-02T10:26:29.828Z",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "set me free, pt. 2|micronesia": {
       "title": "Set Me Free, Pt. 2",
@@ -6591,7 +6593,7 @@
       "lastNumberOneAt": "2026-12-22T13:51:23.098Z",
       "source": "backfill",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "closer than this|el salvador": {
       "title": "Closer Than This",
@@ -17048,7 +17050,7 @@
       "firstNumberOneAt": "2026-12-22T13:51:23.098Z",
       "lastNumberOneAt": "2026-12-22T13:51:23.098Z",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "christmas love|namibia": {
       "title": "Christmas Love",
@@ -17061,7 +17063,7 @@
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "christmas love|malaysia": {
       "title": "Christmas Love",
@@ -17074,7 +17076,7 @@
       "firstNumberOneAt": "2026-12-23T07:03:40.132Z",
       "lastNumberOneAt": "2026-12-23T07:03:40.132Z",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "christmas love|taiwan": {
       "title": "Christmas Love",
@@ -17100,7 +17102,7 @@
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "christmas love|antigua & barbuda": {
       "title": "Christmas Love",
@@ -17113,24 +17115,50 @@
       "firstNumberOneAt": "2026-12-22T17:03:42.320Z",
       "lastNumberOneAt": "2026-12-22T17:03:42.320Z",
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     },
     "christmas love|vietnam": {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Vietnam",
-      "lastRank": 11,
+      "lastRank": 5,
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "firstSeenAt": "2026-12-23T11:03:46.945Z",
       "firstNumberOneAt": null,
       "lastNumberOneAt": null,
       "lastSales": 0,
-      "lastSeenAt": "2026-12-23T14:03:41.490Z"
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
+    },
+    "christmas love|gambia": {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Gambia",
+      "lastRank": 1,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "firstSeenAt": "2026-12-23T15:03:40.381Z",
+      "firstNumberOneAt": "2026-12-23T15:03:40.381Z",
+      "lastNumberOneAt": "2026-12-23T15:03:40.381Z",
+      "lastSales": 0,
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
+    },
+    "christmas love|uganda": {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Uganda",
+      "lastRank": 1,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "firstSeenAt": "2026-12-23T15:03:40.381Z",
+      "firstNumberOneAt": "2026-12-23T15:03:40.381Z",
+      "lastNumberOneAt": "2026-12-23T15:03:40.381Z",
+      "lastSales": 0,
+      "lastSeenAt": "2026-12-23T15:03:40.381Z"
     }
   },
   "totals": {
-    "numberOneEvents": 1397,
+    "numberOneEvents": 1399,
     "songsWithNumberOne": 29
   }
 }
