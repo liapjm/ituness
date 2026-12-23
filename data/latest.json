@@ -1,17 +1,12 @@
 {
-  "generatedAt": "2026-12-23T21:03:40.733Z",
+  "generatedAt": "2026-12-23T22:03:48.286Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 31,
   "totalNumberOneRegionsCurrent": 5,
   "newSongsDetected": [],
-  "newNumberOnes": [
-    {
-      "title": "Christmas Love",
-      "region": "Vietnam"
-    }
-  ],
+  "newNumberOnes": [],
   "reEntries": [],
   "stillNumberOne": [
     {
@@ -29,6 +24,10 @@
     {
       "title": "Christmas Love",
       "region": "Uganda"
+    },
+    {
+      "title": "Christmas Love",
+      "region": "Vietnam"
     }
   ],
   "currentChart": [
@@ -89,9 +88,9 @@
       "artist": "Jimin",
       "region": "Vietnam",
       "rank": 1,
-      "previousRank": 2,
-      "rankChange": "+1",
-      "rankDelta": 1,
+      "previousRank": 1,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -141,9 +140,9 @@
       "artist": "Jimin",
       "region": "Jordan",
       "rank": 10,
-      "previousRank": 9,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 10,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
@@ -271,9 +270,9 @@
       "artist": "Jimin",
       "region": "Singapore",
       "rank": 25,
-      "previousRank": 72,
-      "rankChange": "+47",
-      "rankDelta": 47,
+      "previousRank": 25,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -349,9 +348,9 @@
       "artist": "Jimin & HA SUNG WOON",
       "region": "Sri Lanka",
       "rank": 50,
-      "previousRank": 46,
-      "rankChange": "-4",
-      "rankDelta": -4,
+      "previousRank": 50,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -414,9 +413,9 @@
       "artist": "Jimin",
       "region": "Taiwan",
       "rank": 55,
-      "previousRank": 52,
-      "rankChange": "-3",
-      "rankDelta": -3,
+      "previousRank": 55,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
