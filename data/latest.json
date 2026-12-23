@@ -1,22 +1,19 @@
 {
-  "generatedAt": "2026-12-23T06:03:48.636Z",
+  "generatedAt": "2026-12-23T07:03:40.132Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 26,
-  "totalNumberOneRegionsCurrent": 3,
+  "totalNumberOneRegionsCurrent": 2,
   "newSongsDetected": [],
-  "newNumberOnes": [],
-  "reEntries": [],
-  "stillNumberOne": [
+  "newNumberOnes": [
     {
       "title": "Christmas Love",
-      "region": "Antigua & Barbuda"
-    },
-    {
-      "title": "Closer Than This",
-      "region": "Argentina"
-    },
+      "region": "Malaysia"
+    }
+  ],
+  "reEntries": [],
+  "stillNumberOne": [
     {
       "title": "Christmas Love",
       "region": "Niger"
@@ -26,27 +23,14 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Antigua & Barbuda",
+      "region": "Malaysia",
       "rank": 1,
-      "previousRank": 1,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "previousRank": 3,
+      "rankChange": "+2",
+      "rankDelta": 2,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Argentina",
-      "rank": 1,
-      "previousRank": 1,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 2,
       "stale": false
     },
     {
@@ -63,16 +47,29 @@
       "stale": false
     },
     {
+      "title": "Closer Than This",
+      "artist": "Jimin",
+      "region": "Argentina",
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": "-1",
+      "rankDelta": -1,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 2,
+      "stale": false
+    },
+    {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Malaysia",
+      "region": "Antigua & Barbuda",
       "rank": 3,
-      "previousRank": 3,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "previousRank": 1,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -206,19 +203,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 24,
-      "previousRank": 24,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Niger",
@@ -232,13 +216,26 @@
       "stale": false
     },
     {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Taiwan",
+      "rank": 38,
+      "previousRank": 24,
+      "rankChange": "-14",
+      "rankDelta": -14,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "With You",
       "artist": "Jimin & HA SUNG WOON",
       "region": "Sri Lanka",
-      "rank": 38,
+      "rank": 40,
       "previousRank": 38,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -379,7 +376,7 @@
     "Who (Shibuyakei Remix)": 13,
     "Who (Instrumental)": 15,
     "Who (Funky Remix)": 17,
-    "Christmas Love": 23,
+    "Christmas Love": 24,
     "Who (Beautiful Mind Remix)": 25,
     "Like Crazy (Deep House Remix)": 33,
     "Like Crazy (UK Garage Remix)": 35,
@@ -394,7 +391,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1396,
+    "totalNumberOneEvents": 1397,
     "uniqueSongsWithNumberOne": 29
   }
 }
