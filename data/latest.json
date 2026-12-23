@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2026-12-23T17:03:31.368Z",
+  "generatedAt": "2026-12-23T18:03:42.566Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 30,
-  "totalNumberOneRegionsCurrent": 3,
+  "jiminEntriesFound": 29,
+  "totalNumberOneRegionsCurrent": 4,
   "newSongsDetected": [],
-  "newNumberOnes": [],
+  "newNumberOnes": [
+    {
+      "title": "Christmas Love",
+      "region": "Swaziland"
+    }
+  ],
   "reEntries": [],
   "stillNumberOne": [
     {
@@ -52,6 +57,19 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
+      "region": "Swaziland",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
       "region": "Uganda",
       "rank": 1,
       "previousRank": 1,
@@ -78,9 +96,9 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Malaysia",
-      "rank": 3,
-      "previousRank": 3,
+      "region": "Antigua & Barbuda",
+      "rank": 4,
+      "previousRank": 4,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -91,11 +109,11 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Antigua & Barbuda",
+      "region": "Malaysia",
       "rank": 4,
-      "previousRank": 4,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "previousRank": 3,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -120,19 +138,6 @@
       "region": "Jordan",
       "rank": 9,
       "previousRank": 9,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Namibia",
-      "rank": 13,
-      "previousRank": 13,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -190,6 +195,19 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Namibia",
+      "rank": 17,
+      "previousRank": 13,
+      "rankChange": "-4",
+      "rankDelta": -4,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
       "stale": false
     },
     {
@@ -271,11 +289,11 @@
       "stale": false
     },
     {
-      "title": "With You",
-      "artist": "Jimin & HA SUNG WOON",
-      "region": "Sri Lanka",
-      "rank": 43,
-      "previousRank": 43,
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Gambia",
+      "rank": 44,
+      "previousRank": 44,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -284,13 +302,13 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Gambia",
-      "rank": 44,
-      "previousRank": 44,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "title": "With You",
+      "artist": "Jimin & HA SUNG WOON",
+      "region": "Sri Lanka",
+      "rank": 45,
+      "previousRank": 43,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -386,32 +404,6 @@
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "stale": false
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 90,
-      "previousRank": 90,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Like Crazy",
-      "artist": "Jimin",
-      "region": "Vietnam",
-      "rank": 93,
-      "previousRank": 93,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
     }
   ],
   "lifetimeTotalsBySong": {
@@ -431,7 +423,7 @@
     "Who (Shibuyakei Remix)": 13,
     "Who (Instrumental)": 15,
     "Who (Funky Remix)": 17,
-    "Christmas Love": 26,
+    "Christmas Love": 27,
     "Who (Beautiful Mind Remix)": 25,
     "Like Crazy (Deep House Remix)": 33,
     "Like Crazy (UK Garage Remix)": 35,
@@ -446,7 +438,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1399,
+    "totalNumberOneEvents": 1400,
     "uniqueSongsWithNumberOne": 29
   }
 }
