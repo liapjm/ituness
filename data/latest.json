@@ -1,12 +1,17 @@
 {
-  "generatedAt": "2026-12-24T04:03:47.109Z",
+  "generatedAt": "2026-12-24T05:03:51.351Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
   "jiminEntriesFound": 32,
-  "totalNumberOneRegionsCurrent": 5,
+  "totalNumberOneRegionsCurrent": 6,
   "newSongsDetected": [],
-  "newNumberOnes": [],
+  "newNumberOnes": [
+    {
+      "title": "Christmas Love",
+      "region": "Argentina"
+    }
+  ],
   "reEntries": [],
   "stillNumberOne": [
     {
@@ -31,6 +36,19 @@
     }
   ],
   "currentChart": [
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Argentina",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": "NEW",
+      "rankDelta": null,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
     {
       "title": "Christmas Love",
       "artist": "Jimin",
@@ -97,19 +115,6 @@
       "stale": false
     },
     {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Argentina",
-      "rank": 2,
-      "previousRank": 2,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 2,
-      "stale": false
-    },
-    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Antigua & Barbuda",
@@ -120,6 +125,19 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Closer Than This",
+      "artist": "Jimin",
+      "region": "Argentina",
+      "rank": 4,
+      "previousRank": 2,
+      "rankChange": "-2",
+      "rankDelta": -2,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 2,
       "stale": false
     },
     {
@@ -192,9 +210,9 @@
       "artist": "Jimin",
       "region": "Jordan",
       "rank": 17,
-      "previousRank": 16,
-      "rankChange": "-1",
-      "rankDelta": -1,
+      "previousRank": 17,
+      "rankChange": "=",
+      "rankDelta": 0,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
@@ -266,19 +284,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 26,
-      "previousRank": 25,
-      "rankChange": "-1",
-      "rankDelta": -1,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Niger",
@@ -295,10 +300,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Saudi Arabia",
-      "rank": 32,
-      "previousRank": 27,
-      "rankChange": "-5",
-      "rankDelta": -5,
+      "rank": 38,
+      "previousRank": 32,
+      "rankChange": "-6",
+      "rankDelta": -6,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
@@ -312,6 +317,19 @@
       "previousRank": 43,
       "rankChange": "=",
       "rankDelta": 0,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 43,
+      "previousRank": 26,
+      "rankChange": "-17",
+      "rankDelta": -17,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -433,19 +451,6 @@
       "everHitNumberOne": true,
       "numberOneCount": 1,
       "stale": false
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 62,
-      "previousRank": 62,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
     }
   ],
   "lifetimeTotalsBySong": {
@@ -465,7 +470,7 @@
     "Who (Shibuyakei Remix)": 13,
     "Who (Instrumental)": 15,
     "Who (Funky Remix)": 17,
-    "Christmas Love": 28,
+    "Christmas Love": 29,
     "Who (Beautiful Mind Remix)": 25,
     "Like Crazy (Deep House Remix)": 33,
     "Like Crazy (UK Garage Remix)": 35,
@@ -480,7 +485,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1401,
+    "totalNumberOneEvents": 1402,
     "uniqueSongsWithNumberOne": 29
   }
 }
