@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:03:38.345Z",
+  "generatedAt": "2026-12-25T09:03:50.938Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -106,9 +106,9 @@
       "stale": false
     },
     {
-      "title": "Like Crazy",
+      "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Belarus",
+      "region": "Uganda",
       "rank": 6,
       "previousRank": 6,
       "rankChange": "=",
@@ -119,13 +119,13 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
+      "title": "Like Crazy",
       "artist": "Jimin",
-      "region": "Uganda",
-      "rank": 6,
+      "region": "Belarus",
+      "rank": 7,
       "previousRank": 6,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -262,6 +262,19 @@
       "stale": false
     },
     {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 36,
+      "previousRank": null,
+      "rankChange": "RE",
+      "rankDelta": null,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin & Loco",
       "region": "Gambia",
@@ -301,19 +314,6 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Namibia",
-      "rank": 45,
-      "previousRank": 45,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
-      "stale": false
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Gambia",
@@ -337,6 +337,19 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Namibia",
+      "rank": 49,
+      "previousRank": 45,
+      "rankChange": "-4",
+      "rankDelta": -4,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
       "stale": false
     },
     {
@@ -395,23 +408,10 @@
       "title": "With You",
       "artist": "Jimin & HA SUNG WOON",
       "region": "Sri Lanka",
-      "rank": 75,
+      "rank": 77,
       "previousRank": 75,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Malaysia",
-      "rank": 90,
-      "previousRank": 90,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
