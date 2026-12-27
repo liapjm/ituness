@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-27T04:03:45.859Z",
+  "generatedAt": "2026-12-27T05:03:40.858Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 31,
-  "totalNumberOneRegionsCurrent": 3,
+  "jiminEntriesFound": 30,
+  "totalNumberOneRegionsCurrent": 2,
   "newSongsDetected": [],
   "newNumberOnes": [],
   "reEntries": [],
   "stillNumberOne": [
-    {
-      "title": "Christmas Love",
-      "region": "Argentina"
-    },
     {
       "title": "Christmas Love",
       "region": "Gambia"
@@ -23,19 +19,6 @@
     }
   ],
   "currentChart": [
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Argentina",
-      "rank": 1,
-      "previousRank": 1,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
     {
       "title": "Christmas Love",
       "artist": "Jimin",
@@ -78,9 +61,9 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Vietnam",
-      "rank": 7,
-      "previousRank": 7,
+      "region": "Antigua & Barbuda",
+      "rank": 8,
+      "previousRank": 8,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -91,11 +74,24 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Antigua & Barbuda",
-      "rank": 8,
-      "previousRank": 8,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "region": "Vietnam",
+      "rank": 9,
+      "previousRank": 7,
+      "rankChange": "-2",
+      "rankDelta": -2,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Argentina",
+      "rank": 11,
+      "previousRank": 1,
+      "rankChange": "-10",
+      "rankDelta": -10,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -234,19 +230,6 @@
     {
       "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 29,
-      "previousRank": 29,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
       "region": "Jordan",
       "rank": 41,
       "previousRank": 41,
@@ -375,13 +358,13 @@
       "stale": false
     },
     {
-      "title": "Who",
+      "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Singapore",
-      "rank": 58,
-      "previousRank": 58,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rank": 61,
+      "previousRank": 29,
+      "rankChange": "-32",
+      "rankDelta": -32,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -401,19 +384,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Colombia",
-      "rank": 72,
-      "previousRank": 72,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Namibia",
@@ -424,6 +394,19 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 91,
+      "previousRank": 58,
+      "rankChange": "-33",
+      "rankDelta": -33,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     }
   ],
