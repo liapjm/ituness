@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:03:41.997Z",
+  "generatedAt": "2026-12-28T17:03:43.262Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -107,19 +107,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 15,
-      "previousRank": 15,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
@@ -143,6 +130,19 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 18,
+      "previousRank": 15,
+      "rankChange": "-3",
+      "rankDelta": -3,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -188,10 +188,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Uganda",
-      "rank": 23,
+      "rank": 24,
       "previousRank": 23,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
