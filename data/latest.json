@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T08:03:36.067Z",
+  "generatedAt": "2026-12-28T09:03:41.832Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 28,
+  "jiminEntriesFound": 25,
   "totalNumberOneRegionsCurrent": 1,
   "newSongsDetected": [],
   "newNumberOnes": [],
@@ -58,10 +58,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Antigua & Barbuda",
-      "rank": 8,
+      "rank": 11,
       "previousRank": 8,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-3",
+      "rankDelta": -3,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -328,19 +328,6 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Vietnam",
-      "rank": 83,
-      "previousRank": 83,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Belarus",
@@ -351,32 +338,6 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 86,
-      "previousRank": 86,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Taiwan",
-      "rank": 96,
-      "previousRank": 96,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
       "stale": false
     }
   ],
