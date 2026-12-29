@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:03:46.065Z",
+  "generatedAt": "2026-12-29T03:03:34.756Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -45,10 +45,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Swaziland",
-      "rank": 5,
+      "rank": 6,
       "previousRank": 5,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -237,19 +237,6 @@
       "stale": false
     },
     {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Laos",
-      "rank": 45,
-      "previousRank": 45,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Micronesia",
@@ -276,16 +263,16 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Jordan",
-      "rank": 49,
-      "previousRank": 49,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "title": "Smeraldo Garden Marching Band",
+      "artist": "Jimin & Loco",
+      "region": "Laos",
+      "rank": 46,
+      "previousRank": 45,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -299,6 +286,19 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Jordan",
+      "rank": 50,
+      "previousRank": 49,
+      "rankChange": "-1",
+      "rankDelta": -1,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
       "stale": false
     },
     {
