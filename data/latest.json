@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:03:35.971Z",
+  "generatedAt": "2026-12-29T12:03:39.463Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -53,10 +53,10 @@
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Cape Verde",
-      "rank": 12,
+      "rank": 11,
       "previousRank": 12,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "+1",
+      "rankDelta": 1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -115,6 +115,19 @@
       "stale": false
     },
     {
+      "title": "Like Crazy (English Version)",
+      "artist": "Jimin",
+      "region": "Cape Verde",
+      "rank": 18,
+      "previousRank": 21,
+      "rankChange": "+3",
+      "rankDelta": 3,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "stale": false
+    },
+    {
       "title": "Angel Pt. 2 (feat. JVKE, Charlie Puth & Muni Long)",
       "artist": "Jimin & Fast & Furious: The Fast Saga",
       "region": "Guinea-Bissau",
@@ -151,19 +164,6 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Like Crazy (English Version)",
-      "artist": "Jimin",
-      "region": "Cape Verde",
-      "rank": 21,
-      "previousRank": 21,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
       "stale": false
     },
     {
@@ -297,29 +297,29 @@
       "stale": false
     },
     {
+      "title": "Smeraldo Garden Marching Band",
+      "artist": "Jimin & Loco",
+      "region": "Cape Verde",
+      "rank": 52,
+      "previousRank": 55,
+      "rankChange": "+3",
+      "rankDelta": 3,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Jordan",
       "rank": 52,
-      "previousRank": 51,
-      "rankChange": "-1",
-      "rankDelta": -1,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
-      "stale": false
-    },
-    {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Cape Verde",
-      "rank": 55,
-      "previousRank": 55,
+      "previousRank": 52,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
       "stale": false
     }
   ],
