@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:03:44.362Z",
+  "generatedAt": "2026-12-29T19:03:49.104Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -76,9 +76,9 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
+      "title": "Who",
       "artist": "Jimin",
-      "region": "Antigua & Barbuda",
+      "region": "Guinea-Bissau",
       "rank": 15,
       "previousRank": 15,
       "rankChange": "=",
@@ -89,13 +89,13 @@
       "stale": false
     },
     {
-      "title": "Who",
+      "title": "Christmas Love",
       "artist": "Jimin",
-      "region": "Guinea-Bissau",
-      "rank": 15,
+      "region": "Antigua & Barbuda",
+      "rank": 16,
       "previousRank": 15,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -167,19 +167,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 23,
-      "previousRank": 23,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Uganda",
@@ -200,6 +187,19 @@
       "previousRank": 27,
       "rankChange": "=",
       "rankDelta": 0,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Singapore",
+      "rank": 28,
+      "previousRank": 23,
+      "rankChange": "-5",
+      "rankDelta": -5,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
