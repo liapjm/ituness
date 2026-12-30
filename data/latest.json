@@ -1,34 +1,40 @@
 {
-  "generatedAt": "2026-12-30T06:03:46.435Z",
+  "generatedAt": "2026-12-30T07:03:45.049Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 28,
-  "totalNumberOneRegionsCurrent": 0,
+  "jiminEntriesFound": 26,
+  "totalNumberOneRegionsCurrent": 1,
   "newSongsDetected": [],
   "newNumberOnes": [],
-  "reEntries": [],
+  "reEntries": [
+    {
+      "title": "Christmas Love",
+      "region": "Gambia",
+      "timesAtNumberOne": 2
+    }
+  ],
   "stillNumberOne": [],
   "currentChart": [
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Gambia",
+      "rank": 1,
+      "previousRank": 4,
+      "rankChange": "+3",
+      "rankDelta": 3,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 2,
+      "stale": false
+    },
     {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Niger",
       "rank": 2,
       "previousRank": 2,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Gambia",
-      "rank": 4,
-      "previousRank": 4,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
@@ -115,19 +121,6 @@
       "stale": false
     },
     {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Philippines",
-      "rank": 14,
-      "previousRank": 14,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Angel Pt. 1 (feat. Kodak Black, NLE Choppa, JVKE & Muni Long)",
       "artist": "Jimin & Fast & Furious: The Fast Saga",
       "region": "Guinea-Bissau",
@@ -154,19 +147,6 @@
       "stale": false
     },
     {
-      "title": "Rebirth (Intro)",
-      "artist": "Jimin",
-      "region": "Philippines",
-      "rank": 16,
-      "previousRank": 16,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
-      "stale": false
-    },
-    {
       "title": "Like Crazy (English Version)",
       "artist": "Jimin",
       "region": "Cape Verde",
@@ -177,19 +157,6 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Uganda",
-      "rank": 23,
-      "previousRank": 23,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -219,16 +186,42 @@
       "stale": false
     },
     {
-      "title": "Who",
+      "title": "Closer Than This",
       "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 41,
-      "previousRank": 41,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "region": "Philippines",
+      "rank": 27,
+      "previousRank": 14,
+      "rankChange": "-13",
+      "rankDelta": -13,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Uganda",
+      "rank": 28,
+      "previousRank": 23,
+      "rankChange": "-5",
+      "rankDelta": -5,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Rebirth (Intro)",
+      "artist": "Jimin",
+      "region": "Philippines",
+      "rank": 34,
+      "previousRank": 16,
+      "rankChange": "-18",
+      "rankDelta": -18,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
       "stale": false
     },
     {
@@ -360,19 +353,6 @@
       "everHitNumberOne": false,
       "numberOneCount": 0,
       "stale": false
-    },
-    {
-      "title": "Rebirth (Intro)",
-      "artist": "Jimin",
-      "region": "Singapore",
-      "rank": 68,
-      "previousRank": 68,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
-      "stale": false
     }
   ],
   "lifetimeTotalsBySong": {
@@ -407,7 +387,7 @@
     "Vibe": 101
   },
   "lifetimeTotals": {
-    "totalNumberOneEvents": 1402,
+    "totalNumberOneEvents": 1403,
     "uniqueSongsWithNumberOne": 29
   }
 }
