@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:03:43.419Z",
+  "generatedAt": "2026-12-30T09:03:45.144Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -185,19 +185,6 @@
       "stale": false
     },
     {
-      "title": "Closer Than This",
-      "artist": "Jimin",
-      "region": "Philippines",
-      "rank": 27,
-      "previousRank": 27,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Uganda",
@@ -211,16 +198,16 @@
       "stale": false
     },
     {
-      "title": "Rebirth (Intro)",
+      "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Philippines",
-      "rank": 34,
-      "previousRank": 34,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rank": 33,
+      "previousRank": 27,
+      "rankChange": "-6",
+      "rankDelta": -6,
       "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -309,6 +296,19 @@
       "previousRank": 50,
       "rankChange": "=",
       "rankDelta": 0,
+      "sales": 0,
+      "everHitNumberOne": false,
+      "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Rebirth (Intro)",
+      "artist": "Jimin",
+      "region": "Philippines",
+      "rank": 50,
+      "previousRank": 34,
+      "rankChange": "-16",
+      "rankDelta": -16,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
