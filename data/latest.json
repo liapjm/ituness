@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T06:03:39.601Z",
+  "generatedAt": "2026-12-31T07:03:45.180Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 25,
+  "jiminEntriesFound": 24,
   "totalNumberOneRegionsCurrent": 1,
   "newSongsDetected": [],
   "newNumberOnes": [],
@@ -81,19 +81,6 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Swaziland",
-      "rank": 12,
-      "previousRank": 12,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
@@ -117,6 +104,19 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Swaziland",
+      "rank": 14,
+      "previousRank": 12,
+      "rankChange": "-2",
+      "rankDelta": -2,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -255,19 +255,6 @@
       "region": "Gambia",
       "rank": 46,
       "previousRank": 46,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Malaysia",
-      "rank": 49,
-      "previousRank": 49,
       "rankChange": "=",
       "rankDelta": 0,
       "sales": 0,
