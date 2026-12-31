@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:03:44.300Z",
+  "generatedAt": "2026-12-31T21:03:38.438Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -68,19 +68,6 @@
       "stale": false
     },
     {
-      "title": "Promise",
-      "artist": "Jimin",
-      "region": "Bulgaria",
-      "rank": 13,
-      "previousRank": 13,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Closer Than This",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
@@ -104,19 +91,6 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Swaziland",
-      "rank": 14,
-      "previousRank": 14,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -146,6 +120,19 @@
       "stale": false
     },
     {
+      "title": "Promise",
+      "artist": "Jimin",
+      "region": "Bulgaria",
+      "rank": 16,
+      "previousRank": 13,
+      "rankChange": "-3",
+      "rankDelta": -3,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Like Crazy",
       "artist": "Jimin",
       "region": "Guinea-Bissau",
@@ -153,6 +140,19 @@
       "previousRank": 16,
       "rankChange": "=",
       "rankDelta": 0,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Swaziland",
+      "rank": 16,
+      "previousRank": 14,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -276,19 +276,6 @@
       "stale": false
     },
     {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Uganda",
-      "rank": 49,
-      "previousRank": 49,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Like Crazy (English Version)",
       "artist": "Jimin",
       "region": "Micronesia",
@@ -299,6 +286,19 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Christmas Love",
+      "artist": "Jimin",
+      "region": "Uganda",
+      "rank": 50,
+      "previousRank": 49,
+      "rankChange": "-1",
+      "rankDelta": -1,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -331,10 +331,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Jordan",
-      "rank": 78,
+      "rank": 80,
       "previousRank": 78,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-2",
+      "rankDelta": -2,
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
