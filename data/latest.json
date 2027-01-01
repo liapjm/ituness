@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T00:03:44.850Z",
+  "generatedAt": "2027-01-01T01:03:45.702Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
-  "jiminEntriesFound": 25,
+  "jiminEntriesFound": 24,
   "totalNumberOneRegionsCurrent": 1,
   "newSongsDetected": [],
   "newNumberOnes": [],
@@ -146,19 +146,6 @@
       "stale": false
     },
     {
-      "title": "Promise",
-      "artist": "Jimin",
-      "region": "Bulgaria",
-      "rank": 20,
-      "previousRank": 20,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Like Crazy (English Version)",
       "artist": "Jimin",
       "region": "Cape Verde",
@@ -169,6 +156,19 @@
       "sales": 0,
       "everHitNumberOne": false,
       "numberOneCount": 0,
+      "stale": false
+    },
+    {
+      "title": "Promise",
+      "artist": "Jimin",
+      "region": "Bulgaria",
+      "rank": 24,
+      "previousRank": 20,
+      "rankChange": "-4",
+      "rankDelta": -4,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
       "stale": false
     },
     {
@@ -200,6 +200,19 @@
     {
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin & Loco",
+      "region": "Laos",
+      "rank": 39,
+      "previousRank": 44,
+      "rankChange": "+5",
+      "rankDelta": 5,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
+      "title": "Smeraldo Garden Marching Band",
+      "artist": "Jimin & Loco",
       "region": "Gambia",
       "rank": 43,
       "previousRank": 43,
@@ -214,19 +227,6 @@
       "title": "Who",
       "artist": "Jimin",
       "region": "Gambia",
-      "rank": 44,
-      "previousRank": 44,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Smeraldo Garden Marching Band",
-      "artist": "Jimin & Loco",
-      "region": "Laos",
       "rank": 44,
       "previousRank": 44,
       "rankChange": "=",
@@ -305,10 +305,10 @@
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Uganda",
-      "rank": 52,
+      "rank": 53,
       "previousRank": 52,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -325,19 +325,6 @@
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Christmas Love",
-      "artist": "Jimin",
-      "region": "Jordan",
-      "rank": 81,
-      "previousRank": 81,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": false,
-      "numberOneCount": 0,
       "stale": false
     }
   ],
