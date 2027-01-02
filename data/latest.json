@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:03:36.688Z",
+  "generatedAt": "2027-01-02T07:03:36.708Z",
   "regionsFetched": 119,
   "regionsSucceeded": 119,
   "regionsFailed": 0,
@@ -172,32 +172,6 @@
       "stale": false
     },
     {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Romania",
-      "rank": 36,
-      "previousRank": 36,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
-      "title": "Who",
-      "artist": "Jimin",
-      "region": "Argentina",
-      "rank": 37,
-      "previousRank": 37,
-      "rankChange": "=",
-      "rankDelta": 0,
-      "sales": 0,
-      "everHitNumberOne": true,
-      "numberOneCount": 1,
-      "stale": false
-    },
-    {
       "title": "Smeraldo Garden Marching Band",
       "artist": "Jimin & Loco",
       "region": "Laos",
@@ -276,6 +250,19 @@
       "stale": false
     },
     {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Romania",
+      "rank": 50,
+      "previousRank": 36,
+      "rankChange": "-14",
+      "rankDelta": -14,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Like Crazy (English Version)",
       "artist": "Jimin",
       "region": "Micronesia",
@@ -302,13 +289,26 @@
       "stale": false
     },
     {
+      "title": "Who",
+      "artist": "Jimin",
+      "region": "Argentina",
+      "rank": 56,
+      "previousRank": 37,
+      "rankChange": "-19",
+      "rankDelta": -19,
+      "sales": 0,
+      "everHitNumberOne": true,
+      "numberOneCount": 1,
+      "stale": false
+    },
+    {
       "title": "Christmas Love",
       "artist": "Jimin",
       "region": "Uganda",
-      "rank": 55,
+      "rank": 56,
       "previousRank": 55,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
@@ -331,10 +331,10 @@
       "title": "Promise",
       "artist": "Jimin",
       "region": "Bulgaria",
-      "rank": 89,
+      "rank": 90,
       "previousRank": 89,
-      "rankChange": "=",
-      "rankDelta": 0,
+      "rankChange": "-1",
+      "rankDelta": -1,
       "sales": 0,
       "everHitNumberOne": true,
       "numberOneCount": 1,
